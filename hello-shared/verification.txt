@@ -1,0 +1,15 @@
+=== Artifact architectures ===
+hello:         ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-aarch64.so.1, BuildID[sha1]=1a639dfddb25b3934202c0943232ccc43508425f, for GNU/Linux 3.7.0, not stripped
+libmessage.so: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, BuildID[sha1]=3da7b62953828414ffca3f6c1928b6409d5a108e, not stripped
+=== Executable dependencies and runtime path ===
+ 0x0000000000000001 (NEEDED)             Shared library: [libmessage.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN]
+=== print_message in executable ===
+     6: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND print_message
+    73: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND print_message
+=== print_message and printf in shared library ===
+     8: 0000000000000600    12 FUNC    GLOBAL DEFAULT   11 print_message
+    64: 0000000000000600    12 FUNC    GLOBAL DEFAULT   11 print_message
+=== Shared library dependencies ===
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
